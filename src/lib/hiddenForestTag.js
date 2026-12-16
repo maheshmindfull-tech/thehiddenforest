@@ -7,7 +7,17 @@ export function isDearPunePath(pathname) {
     .split("?")[0]
     .split("#")[0]
     .replace(/\/+$/, "") || "/";
-  return bare === "/" || bare === "/thank-you";
+  return (
+    bare === "/" ||
+    bare === "/thank-you" ||
+    bare === "/dear-pune" ||
+    bare.startsWith("/dear-pune/") ||
+    bare === "/coming-soon2" ||
+    bare.startsWith("/coming-soon2/") ||
+    bare === "/coming-soon4" ||
+    bare.startsWith("/coming-soon4/") ||
+    bare === "/coming-soon/thank-you"
+  );
 }
 
 function disableFlag(disabled) {

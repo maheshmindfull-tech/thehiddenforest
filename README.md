@@ -1,6 +1,6 @@
 # The Hidden Forest — Dear Pune
 
-Standalone copy of the `/dear-pune` campaign page, including its responsive artwork/video, lead form, thank-you page, page analytics, and lead integrations.
+Standalone copy of the `/dear-pune`, `/coming-soon2`, and `/coming-soon4` campaign pages, including their responsive artwork/video, lead forms, thank-you flows, page analytics, and lead integrations.
 
 ## Run locally
 
@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Open the `/dear-pune` route. The form validates name, Indian mobile number, email, and consent before sending a lead.
+Open `/dear-pune`, `/coming-soon2`, or `/coming-soon4`. Registration forms validate name, Indian mobile number, email, and consent before sending a lead. Coming Soon registrations share a confirmation page and return to the page where the form was submitted.
 
 ## Google Sheets
 

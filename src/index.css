@@ -30,6 +30,25 @@
   font-family: Fraunces, Georgia, "Times New Roman", serif;
 }
 
+.coming-soon,
+.coming-soon * {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.coming-soon .poster-serif,
+.coming-soon .poster-serif * {
+  font-family: Fraunces, Georgia, "Times New Roman", serif;
+}
+
+.coming-soon .ui,
+.coming-soon .ui * {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.coming-soon .ui .poster-serif {
+  font-family: Fraunces, Georgia, "Times New Roman", serif;
+}
+
 @media (max-width: 1023px) {
   .poster-legible {
     text-shadow:
